@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- ホーム画面用アイコンの元データ。tools/make-icons.ps1 で PNG にします -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&display=block">
+<style>html,body{margin:0;padding:0;overflow:hidden;background:#12502f}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script>
+async function draw(){
+  const S=+(new URLSearchParams(location.search).get('s'))||180, c=document.getElementById('c'); c.width=c.height=S;
+  try{ await document.fonts.load('900 40px "Zen Kaku Gothic New"'); await document.fonts.load('700 15px "Zen Kaku Gothic New"'); }catch(e){}
+  const x=c.getContext('2d'); x.scale(S/180,S/180);
+  const g=x.createLinearGradient(0,0,180,180); g.addColorStop(0,'#2a9a5c'); g.addColorStop(1,'#12502f'); x.fillStyle=g; x.fillRect(0,0,180,180);
+  x.fillStyle='rgba(255,255,255,0.05)'; for(let i=0;i<180;i+=30) x.fillRect(i,0,15,180);
+  x.strokeStyle='rgba(255,255,255,0.28)'; x.lineWidth=3;
+  x.beginPath(); x.moveTo(0,90); x.lineTo(180,90); x.stroke();
+  x.beginPath(); x.arc(90,90,40,0,Math.PI*2); x.stroke();
+  const rr=(X,Y,W,H,R)=>{x.beginPath();x.moveTo(X+R,Y);x.arcTo(X+W,Y,X+W,Y+H,R);x.arcTo(X+W,Y+H,X,Y+H,R);x.arcTo(X,Y+H,X,Y,R);x.arcTo(X,Y,X+W,Y,R);x.closePath();};
+  x.fillStyle='rgba(0,0,0,0.22)'; rr(30,42,100,96,16); x.fill();
+  x.fillStyle='#ffffff'; rr(26,36,100,96,16); x.fill();
+  x.save(); rr(26,36,100,96,16); x.clip(); x.fillStyle='#e5483a'; x.fillRect(26,36,100,28); x.restore();
+  x.fillStyle='#0f3d26'; rr(48,26,10,22,5); x.fill(); rr(94,26,10,22,5); x.fill();
+  x.textAlign='center'; x.textBaseline='middle';
+  x.fillStyle='#fff'; x.font='700 15px "Zen Kaku Gothic New",sans-serif'; x.fillText('個サル',76,51);
+  x.fillStyle='#16231b'; x.font='900 40px "Zen Kaku Gothic New",sans-serif'; x.fillText('週末',72,99);
+  const bx=130,by=128,br=32;
+  x.fillStyle='rgba(0,0,0,0.25)'; x.beginPath(); x.arc(bx+3,by+4,br,0,Math.PI*2); x.fill();
+  x.fillStyle='#fff'; x.beginPath(); x.arc(bx,by,br,0,Math.PI*2); x.fill();
+  x.save(); x.beginPath(); x.arc(bx,by,br,0,Math.PI*2); x.clip();
+  const pent=(cx,cy,r,rot)=>{x.beginPath();for(let i=0;i<5;i++){const a=rot+i*2*Math.PI/5;const px=cx+r*Math.cos(a),py=cy+r*Math.sin(a);i?x.lineTo(px,py):x.moveTo(px,py);}x.closePath();};
+  x.fillStyle='#16231b'; x.strokeStyle='#16231b'; x.lineWidth=2.2;
+  pent(bx,by,11,-Math.PI/2); x.fill();
+  for(let i=0;i<5;i++){ const a=-Math.PI/2+i*2*Math.PI/5;
+    pent(bx+29*Math.cos(a),by+29*Math.sin(a),11,a+Math.PI); x.fill();
+    x.beginPath(); x.moveTo(bx+11*Math.cos(a),by+11*Math.sin(a)); x.lineTo(bx+19*Math.cos(a),by+19*Math.sin(a)); x.stroke(); }
+  x.restore();
+  x.strokeStyle='#16231b'; x.lineWidth=3; x.beginPath(); x.arc(bx,by,br,0,Math.PI*2); x.stroke();
+  x.fillStyle='#ffd23f'; x.beginPath(); x.arc(150,34,18,0,Math.PI*2); x.fill();
+  x.strokeStyle='#12502f'; x.lineWidth=5; x.lineCap='round'; x.lineJoin='round';
+  x.beginPath(); x.moveTo(141,34); x.lineTo(148,41); x.lineTo(160,27); x.stroke();
+}
+draw();
+</script></body></html>

@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796389774499,
+ "updatedAt": 1796390498601,
  "weekends": [
   [
    "2026-12-05",
@@ -161,9 +161,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2915274/",
-   "booked": 14,
+   "booked": 17,
    "cap": 20,
-   "remain": 6
+   "remain": 3
   },
   {
    "fac": "noah",
@@ -176,9 +176,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2915276/",
-   "booked": 11,
+   "booked": 12,
    "cap": 20,
-   "remain": 9
+   "remain": 8
   },
   {
    "fac": "noah",
@@ -307,9 +307,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689435/",
-   "booked": 12,
+   "booked": 13,
    "cap": 20,
-   "remain": 8
+   "remain": 7
   },
   {
    "fac": "noah",
@@ -524,35 +524,35 @@
    "count": 2,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
-   "lastOk": 1796389745411
+   "lastOk": 1796390472956
   },
   "yokota": {
    "ok": true,
    "count": 1,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1796389753276
+   "lastOk": 1796390480906
   },
   "sportivo": {
    "ok": true,
    "count": 6,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1796389768378
+   "lastOk": 1796390493089
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1796389770157
+   "lastOk": 1796390494678
   },
   "noah": {
    "ok": true,
    "count": 25,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
-   "lastOk": 1796389774481
+   "lastOk": 1796390498590
   }
  }
 }

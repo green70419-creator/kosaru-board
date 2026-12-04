@@ -1,0 +1,34 @@
+# 個サルの予定を取りに行って、docs/data.json を更新する
+name: 個サル予定の更新
+
+on:
+  schedule:
+    # 日本時間の朝6時〜夜23時に、毎時15分ごろ実行（GitHubの時計は日本時間より9時間遅い）
+    - cron: "15 21-23,0-14 * * *"
+  workflow_dispatch: # スマホの「今すぐ更新」→「Run workflow」で手動実行
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 予定を取りに行く
+        run: node scrape.mjs
+      - name: 変わっていたら保存する
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json
+          git commit -m "予定を更新" || exit 0
+          git push

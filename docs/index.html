@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>個サル週末ボード</title>
+<meta name="theme-color" content="#1d7449">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+/* 1日ごとに「試合カード」を時間順に並べる。左に大きな開始時刻、右に予約人数のバー */
+:root{
+  --bg:#f2f5f1; --surface:#ffffff; --ink:#16231b; --muted:#5b6a60; --line:#dce4dc;
+  --turf:#1d7449; --turf-soft:#e3f1e8; --few:#b8650f; --few-soft:#fbeedd; --full:#ad3535; --full-soft:#f8e3e3;
+  --unk:#6a736d; --unk-soft:#eceeec;
+  --f-body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+  --f-num:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0e1511; --surface:#16201a; --ink:#e4ece6; --muted:#97a89d; --line:#26342b;
+  --turf:#4fc08a; --turf-soft:#173325; --few:#e8a256; --few-soft:#3a2a16; --full:#e57373; --full-soft:#3a1c1c;
+  --unk:#a3aca6; --unk-soft:#232b26; color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-top:calc(20px + env(safe-area-inset-top,0px));padding-bottom:calc(48px + env(safe-area-inset-bottom,0px))}
+.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-direction:column;gap:4px}
+h1{font-size:1.6rem;margin:0;letter-spacing:.02em}
+.sub{color:var(--muted);font-size:.85rem;margin:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{font:inherit;font-weight:700;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 16px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--turf);border-color:var(--turf);color:var(--surface)}
+.tab:focus-visible,.btn:focus-visible,.book:focus-visible{outline:3px solid var(--turf);outline-offset:2px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.panel .info{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.panel .main{font-weight:700}
+.panel .note{color:var(--muted);font-size:.82rem}
+.btn{font:inherit;font-weight:700;background:var(--turf);color:var(--surface);border:0;border-radius:8px;padding:10px 18px;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-block}
+.day{display:flex;flex-direction:column;gap:10px}
+.day h2{margin:0;font-size:1.05rem;display:flex;align-items:baseline;gap:10px}
+.day h2 .d{font-family:var(--f-num);font-size:1.7rem;font-weight:700}
+.day h2 .count{color:var(--muted);font-size:.82rem;font-weight:400}
+.filters{display:flex;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.filters label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.list{display:flex;flex-direction:column;gap:8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:4px 14px;align-items:center}
+.card.past{opacity:.5}
+.time{font-family:var(--f-num);line-height:1.05}
+.time .s{font-size:1.75rem;font-weight:700;font-variant-numeric:tabular-nums}
+.time .e{font-size:.95rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.body{min-width:0;display:flex;flex-direction:column;gap:2px}
+.fac{font-weight:700}
+.fac small{font-weight:400;color:var(--muted);margin-left:6px;font-size:.78rem}
+.ttl{font-size:.85rem;color:var(--muted);overflow-wrap:anywhere}
+.price{font-size:.82rem}
+.stale{font-size:.75rem;color:var(--few)}
+.side{display:flex;flex-direction:column;align-items:flex-end;gap:6px;min-width:120px}
+.chip{font-size:.75rem;font-weight:700;padding:2px 10px;border-radius:999px;letter-spacing:.04em}
+.chip.ok{background:var(--turf-soft);color:var(--turf)}
+.chip.few{background:var(--few-soft);color:var(--few)}
+.chip.full{background:var(--full-soft);color:var(--full)}
+.chip.unk{background:var(--unk-soft);color:var(--unk)}
+.meter{width:120px;display:flex;flex-direction:column;gap:2px;align-items:flex-end}
+.bar{width:100%;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--turf)}
+.bar.few i{background:var(--few)} .bar.full i{background:var(--full)}
+.nums{font-family:var(--f-num);font-size:.95rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+.nums b{color:var(--ink);font-size:1.1rem}
+.book{font-size:.85rem;font-weight:700;color:var(--turf);border:1.5px solid var(--turf);border-radius:8px;padding:5px 12px;text-decoration:none;white-space:nowrap}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:16px;color:var(--muted);font-size:.9rem}
+.src{flex-direction:column;align-items:stretch}
+.src h3{margin:0;font-size:.95rem}
+.src ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.src li{font-size:.85rem;display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.src a{color:var(--turf)}
+.bad{color:var(--full)} .ok{color:var(--turf)}
+.foot{color:var(--muted);font-size:.78rem;margin:0}
+@media (max-width:560px){
+  .card{grid-template-columns:64px minmax(0,1fr)}
+  .side{grid-column:1 / -1;flex-direction:row;align-items:center;justify-content:space-between;min-width:0;flex-wrap:wrap}
+  .meter{width:110px}
+  .time .s{font-size:1.5rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>個サル週末ボード</h1>
+    <p class="sub">江坂から車で30分以内・5施設の土日の個サル</p>
+  </header>
+
+  <div class="tabs" role="group" aria-label="表示する週">
+    <button class="tab" id="tab-this" aria-pressed="true">今週</button>
+    <button class="tab" id="tab-next" aria-pressed="false">来週</button>
+  </div>
+
+  <section class="panel" aria-live="polite">
+    <div class="info">
+      <span class="main" id="st-main">読み込み中…</span>
+      <span class="note" id="st-note">1時間ごと（朝6時〜夜23時）に自動で更新しています。</span>
+    </div>
+    <a class="btn" id="refresh" target="_blank" rel="noopener">今すぐ更新</a>
+  </section>
+
+  <div class="filters">
+    <label><input type="checkbox" id="hide-full"> 満員の回を隠す</label>
+    <label><input type="checkbox" id="hide-school"> スクールを隠す</label>
+  </div>
+
+  <div id="days"></div>
+
+  <section class="panel src">
+    <h3>施設ごとの取得結果</h3>
+    <ul id="src-list"></ul>
+    <p class="foot">「予約する」を押すと、その回の申込ページが開きます。最後の申込ボタンは自分で押してください。Sportivo吹田はLINEでエントリーします。</p>
+    <p class="foot">「今すぐ更新」を押すとGitHubが開くので、「Run workflow」を押してください。1〜2分後にこのページが自動で新しくなります。</p>
+  </section>
+</div>
+
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const DOW="日月火水木金土";
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* GitHubの「今すぐ実行」画面のURLを、このページのアドレスから作る */
+(function(){
+  const user=location.hostname.split(".")[0];
+  const repo=location.pathname.split("/").filter(Boolean)[0]||"kosaru-board";
+  const url=location.hostname.endsWith("github.io")?`https://github.com/${user}/${repo}/actions/workflows/update.yml`:"#";
+  $("refresh").href=url;
+})();
+
+let data=null, week=0, waitingSince=0;
+const hideFull=$("hide-full"), hideSchool=$("hide-school");
+hideFull.checked=store.get("hideFull")==="1"; hideSchool.checked=store.get("hideSchool")==="1";
+
+function todayKey(){return new Date(Date.now()+9*3600e3).toISOString().slice(0,10)}
+function fmt(ms){return ms?new Date(ms).toLocaleString("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}):""}
+function classify(s){
+  if(s.closed) return ["unk","受付停止"];
+  if(s.full) return ["full","満員"];
+  if(s.remain!=null){ if(s.remain<=0) return ["full","満員"]; if(s.remain<=3) return ["few","残りわずか"]; return ["ok","余裕あり"]; }
+  return ["unk","人数不明"];
+}
+
+function render(){
+  $("tab-this").setAttribute("aria-pressed",week===0);
+  $("tab-next").setAttribute("aria-pressed",week===1);
+  const days=$("days"); days.replaceChildren();
+  if(!data){ days.append(el("div","empty","予定を読み込めませんでした。電波のよいところで開き直してください。")); return; }
+  const today=todayKey();
+  (data.weekends[week]||[]).forEach(dk=>{
+    const [y,m,d]=dk.split("-").map(Number);
+    const dow=new Date(Date.UTC(y,m-1,d)).getUTCDay();
+    let items=data.sessions.filter(s=>s.date===dk);
+    if(hideFull.checked) items=items.filter(s=>classify(s)[0]!=="full");
+    if(hideSchool.checked) items=items.filter(s=>!/スクール/.test(s.title||""));
+    const sec=el("section","day");
+    const h=el("h2"); h.append(el("span","d",m+"/"+d), el("span",null,"("+DOW[dow]+")"), el("span","count",items.length+"件"));
+    const list=el("div","list");
+    if(!items.length) list.append(el("div","empty","この日の個サルは見つかりませんでした。"));
+    items.forEach(s=>{
+      const [cls,label]=classify(s);
+      const c=el("article","card"+(dk<today?" past":""));
+      const t=el("div","time"); t.append(el("div","s",s.start), el("div","e",s.end?"〜"+s.end:""));
+      const b=el("div","body");
+      const f=el("div","fac",s.facName); f.append(el("small",null,s.area||"")); b.append(f);
+      if(s.title) b.append(el("div","ttl",s.title));
+      if(s.price) b.append(el("div","price",s.price));
+      if(s.stale) b.append(el("div","stale","前回取得したときの情報です"));
+      const side=el("div","side"), meter=el("div","meter");
+      meter.append(el("span","chip "+cls,label));
+      if(s.cap){
+        const bar=el("div","bar "+cls), i=el("i"); i.style.width=Math.min(100,Math.round(s.booked/s.cap*100))+"%"; bar.append(i);
+        const n=el("div","nums"); n.append(el("b",null,String(s.booked)), document.createTextNode(" / "+s.cap+"人"));
+        meter.append(bar,n);
+      } else if(s.remain!=null){
+        const n=el("div","nums"); n.append(document.createTextNode("残り "),el("b",null,String(s.remain)),document.createTextNode("枠")); meter.append(n);
+      }
+      side.append(meter);
+      if(/^https:\/\//.test(s.url||"")){ const a=el("a","book","予約する"); a.href=s.url; a.target="_blank"; a.rel="noopener"; side.append(a); }
+      c.append(t,b,side); list.append(c);
+    });
+    sec.append(h,list); days.append(sec);
+  });
+  const ul=$("src-list"); ul.replaceChildren();
+  Object.values(data.sources||{}).forEach(r=>{
+    const li=el("li"); li.append(el("b",null,r.name));
+    li.append(el("span",r.ok?"ok":"bad",r.ok?`OK（${r.count}件）`:`読み取れませんでした（前回の情報を表示）`));
+    if(/^https:\/\//.test(r.url||"")){ const a=el("a",null,"予約ページ"); a.href=r.url; a.target="_blank"; a.rel="noopener"; li.append(a); }
+    ul.append(li);
+  });
+}
+function renderStatus(){
+  const main=$("st-main"), note=$("st-note");
+  main.textContent=data?fmt(data.updatedAt)+" 時点の情報":"まだ読み込めていません";
+  if(waitingSince&&(!data||data.updatedAt<waitingSince)){
+    main.textContent+="（更新を待っています…）";
+    note.textContent="GitHubで「Run workflow」を押したら、1〜2分お待ちください。このページは自動で新しくなります。";
+  } else {
+    note.textContent="1時間ごと（朝6時〜夜23時）に自動で更新しています。";
+  }
+}
+
+async function load(){
+  try{
+    const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok) throw new Error(r.status);
+    const d=await r.json();
+    if(!data||d.updatedAt!==data.updatedAt){ data=d; render(); }
+    if(waitingSince&&data.updatedAt>=waitingSince){ waitingSince=0; store.set("waitingSince","0"); }
+  }catch(e){ if(!data) render(); }
+  renderStatus();
+}
+
+/* 「今すぐ更新」を押したら、新しい情報が届くまで20秒ごとに確認する（最大10分） */
+$("refresh").addEventListener("click",()=>{ waitingSince=Date.now(); store.set("waitingSince",String(waitingSince)); renderStatus(); });
+const saved=+(store.get("waitingSince")||0); if(saved&&Date.now()-saved<10*60e3) waitingSince=saved;
+setInterval(()=>{ if(waitingSince&&Date.now()-waitingSince<10*60e3) load(); else if(waitingSince){ waitingSince=0; renderStatus(); } },20000);
+document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible") load(); });
+
+$("tab-this").addEventListener("click",()=>{week=0;render()});
+$("tab-next").addEventListener("click",()=>{week=1;render()});
+hideFull.addEventListener("change",()=>{store.set("hideFull",hideFull.checked?"1":"0");render()});
+hideSchool.addEventListener("change",()=>{store.set("hideSchool",hideSchool.checked?"1":"0");render()});
+load();
+})();
+</script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796566208546,
+ "updatedAt": 1796569004486,
  "weekends": [
   [
    "2026-12-05",
@@ -268,35 +268,35 @@
    "count": 1,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
-   "lastOk": 1796566189008
+   "lastOk": 1796568983736
   },
   "yokota": {
    "ok": true,
    "count": 1,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1796566196865
+   "lastOk": 1796568992194
   },
   "sportivo": {
    "ok": true,
    "count": 3,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1796566204147
+   "lastOk": 1796568999812
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1796566205679
+   "lastOk": 1796569001670
   },
   "noah": {
    "ok": true,
    "count": 12,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
-   "lastOk": 1796566208532
+   "lastOk": 1796569004475
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796881922473,
+ "updatedAt": 1796889634617,
  "weekends": [
   [
    "2026-12-12",
@@ -129,7 +129,10 @@
    "title": "⭐️大好評、江坂個サル🎁駐車場2時間無料⭐️エンジョイクラス 屋根付き 江坂駅徒歩6分",
    "price": "現地決済 2,000円",
    "status": "受付け中",
-   "url": "https://yoyaku.labola.jp/r/shop/3345/event/show/2789944/"
+   "url": "https://yoyaku.labola.jp/r/shop/3345/event/show/2789944/",
+   "booked": 17,
+   "cap": 20,
+   "remain": 3
   },
   {
    "fac": "noah",
@@ -571,35 +574,35 @@
    "count": 2,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
-   "lastOk": 1796881893608
+   "lastOk": 1796889606887
   },
   "yokota": {
    "ok": true,
    "count": 0,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1796881902091
+   "lastOk": 1796889615160
   },
   "sportivo": {
    "ok": true,
    "count": 6,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1796881915850
+   "lastOk": 1796889628472
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1796881917979
+   "lastOk": 1796889630239
   },
   "noah": {
    "ok": true,
    "count": 29,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
-   "lastOk": 1796881922246
+   "lastOk": 1796889634368
   }
  }
 }

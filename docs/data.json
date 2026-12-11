@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797027269242,
+ "updatedAt": 1797031384484,
  "weekends": [
   [
    "2026-12-12",
@@ -25,7 +25,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -41,7 +42,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -57,7 +59,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -73,7 +76,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -89,7 +93,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -105,7 +110,8 @@
    "booked": 15,
    "cap": 15,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "sportivo",
@@ -150,7 +156,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2937560/",
    "booked": 13,
    "cap": 20,
-   "remain": 7
+   "remain": 7,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -165,7 +172,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2915279/",
    "booked": 10,
    "cap": 20,
-   "remain": 10
+   "remain": 10,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -180,7 +188,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2915278/",
    "booked": 12,
    "cap": 20,
-   "remain": 8
+   "remain": 8,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -195,7 +204,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689590/",
    "booked": 14,
    "cap": 20,
-   "remain": 6
+   "remain": 6,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -211,7 +221,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -227,7 +238,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -243,7 +255,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "sportivo",
@@ -286,7 +299,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689384/",
    "booked": 1,
    "cap": 20,
-   "remain": 19
+   "remain": 19,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -301,7 +315,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689436/",
    "booked": 14,
    "cap": 20,
-   "remain": 6
+   "remain": 6,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -317,7 +332,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -332,7 +348,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689541/",
    "booked": 10,
    "cap": 30,
-   "remain": 20
+   "remain": 20,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -347,7 +364,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689798/",
    "booked": 11,
    "cap": 20,
-   "remain": 9
+   "remain": 9,
+   "stale": true
   },
   {
    "fac": "sportivo",
@@ -388,7 +406,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2919133/",
    "booked": 2,
    "cap": 20,
-   "remain": 18
+   "remain": 18,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -403,7 +422,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2919132/",
    "booked": 0,
    "cap": 20,
-   "remain": 20
+   "remain": 20,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -418,7 +438,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2919134/",
    "booked": 1,
    "cap": 20,
-   "remain": 19
+   "remain": 19,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -433,7 +454,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689591/",
    "booked": 5,
    "cap": 20,
-   "remain": 15
+   "remain": 15,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -449,7 +471,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -465,7 +488,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -480,7 +504,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2902772/",
    "booked": 25,
    "cap": 30,
-   "remain": 5
+   "remain": 5,
+   "stale": true
   },
   {
    "fac": "sportivo",
@@ -509,7 +534,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2905865/",
    "booked": 1,
    "cap": 20,
-   "remain": 19
+   "remain": 19,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -524,7 +550,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2919116/",
    "booked": 6,
    "cap": 16,
-   "remain": 10
+   "remain": 10,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -539,7 +566,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2902775/",
    "booked": 0,
    "cap": 20,
-   "remain": 20
+   "remain": 20,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -554,7 +582,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2763811/",
    "booked": 1,
    "cap": 20,
-   "remain": 19
+   "remain": 19,
+   "stale": true
   },
   {
    "fac": "sportivo",
@@ -577,34 +606,35 @@
    "count": 2,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
-   "lastOk": 1797027242942
+   "lastOk": 1797031358395
   },
   "yokota": {
    "ok": true,
    "count": 0,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1797027250933
+   "lastOk": 1797031366304
   },
   "sportivo": {
    "ok": true,
    "count": 6,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1797027263470
+   "lastOk": 1797031378589
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1797027265146
+   "lastOk": 1797031380317
   },
   "noah": {
-   "ok": true,
+   "ok": false,
    "count": 29,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
+   "msg": "HTTP 429",
    "lastOk": 1797027269231
   }
  }

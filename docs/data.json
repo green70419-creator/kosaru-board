@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797349594023,
+ "updatedAt": 1797373421230,
  "weekends": [
   [
    "2026-12-19",
@@ -66,11 +66,12 @@
    "end": "12:00",
    "title": "2面拡大！個サル(カテゴリー3/サークル)",
    "price": "メンバー 1,900円、ビジター 2,400円",
-   "status": "受付け中",
+   "status": "キャンセル待ち",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689541/",
-   "booked": 29,
+   "booked": 30,
    "cap": 30,
-   "remain": 1
+   "full": true,
+   "remain": 0
   },
   {
    "fac": "noah",
@@ -115,7 +116,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/show/2930359/",
    "booked": 14,
    "cap": 20,
-   "remain": 6
+   "remain": 6,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -128,9 +130,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2919133/",
-   "booked": 5,
+   "booked": 6,
    "cap": 20,
-   "remain": 15
+   "remain": 14
   },
   {
    "fac": "noah",
@@ -250,9 +252,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2905865/",
-   "booked": 4,
+   "booked": 5,
    "cap": 20,
-   "remain": 16
+   "remain": 15
   },
   {
    "fac": "noah",
@@ -427,7 +429,8 @@
    "title": "⭐️大好評、江坂個サル🎁駐車場2時間無料⭐️エンジョイクラス 屋根付き 江坂駅徒歩6分",
    "price": "現地決済 2,000円",
    "status": "受付け中",
-   "url": "https://yoyaku.labola.jp/r/shop/3345/event/show/2789946/"
+   "url": "https://yoyaku.labola.jp/r/shop/3345/event/show/2789946/",
+   "stale": true
   },
   {
    "fac": "noah",
@@ -515,9 +518,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689642/",
-   "booked": 18,
+   "booked": 17,
    "cap": 20,
-   "remain": 2
+   "remain": 3
   },
   {
    "fac": "espark",
@@ -529,7 +532,8 @@
    "title": "江坂朝サル",
    "price": "現地決済 2,000円",
    "status": "受付け中",
-   "url": "https://yoyaku.labola.jp/r/shop/3345/event/show/2930360/"
+   "url": "https://yoyaku.labola.jp/r/shop/3345/event/show/2930360/",
+   "stale": true
   },
   {
    "fac": "noah",
@@ -610,10 +614,11 @@
  ],
  "sources": {
   "espark": {
-   "ok": true,
+   "ok": false,
    "count": 3,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
+   "msg": "HTTP 429",
    "lastOk": 1797349566683
   },
   "yokota": {
@@ -621,28 +626,28 @@
    "count": 0,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1797349574646
+   "lastOk": 1797373402543
   },
   "sportivo": {
    "ok": true,
    "count": 6,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1797349587107
+   "lastOk": 1797373414694
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1797349588849
+   "lastOk": 1797373416344
   },
   "noah": {
    "ok": true,
    "count": 31,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
-   "lastOk": 1797349593854
+   "lastOk": 1797373420986
   }
  }
 }

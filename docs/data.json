@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797756515660,
+ "updatedAt": 1797759633281,
  "weekends": [
   [
    "2026-12-19",
@@ -25,7 +25,8 @@
    "booked": 3,
    "cap": 20,
    "closed": true,
-   "remain": 17
+   "remain": 17,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -40,7 +41,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689385/",
    "booked": 7,
    "cap": 20,
-   "remain": 13
+   "remain": 13,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -55,7 +57,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689437/",
    "booked": 17,
    "cap": 20,
-   "remain": 3
+   "remain": 3,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -71,7 +74,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -86,7 +90,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689542/",
    "booked": 25,
    "cap": 30,
-   "remain": 5
+   "remain": 5,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -101,7 +106,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689799/",
    "booked": 18,
    "cap": 20,
-   "remain": 2
+   "remain": 2,
+   "stale": true
   },
   {
    "fac": "sportivo",
@@ -156,7 +162,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2941360/",
    "booked": 2,
    "cap": 20,
-   "remain": 18
+   "remain": 18,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -171,7 +178,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2941361/",
    "booked": 9,
    "cap": 20,
-   "remain": 11
+   "remain": 11,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -186,7 +194,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2933553/",
    "booked": 1,
    "cap": 20,
-   "remain": 19
+   "remain": 19,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -201,7 +210,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2941362/",
    "booked": 0,
    "cap": 20,
-   "remain": 20
+   "remain": 20,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -216,7 +226,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689592/",
    "booked": 12,
    "cap": 20,
-   "remain": 8
+   "remain": 8,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -232,7 +243,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "espark",
@@ -260,7 +272,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -276,7 +289,8 @@
    "booked": 20,
    "cap": 20,
    "full": true,
-   "remain": 0
+   "remain": 0,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -291,7 +305,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2786452/",
    "booked": 5,
    "cap": 20,
-   "remain": 15
+   "remain": 15,
+   "stale": true
   },
   {
    "fac": "noah",
@@ -306,7 +321,8 @@
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2941919/",
    "booked": 12,
    "cap": 15,
-   "remain": 3
+   "remain": 3,
+   "stale": true
   },
   {
    "fac": "sportivo",
@@ -329,34 +345,35 @@
    "count": 2,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
-   "lastOk": 1797756494620
+   "lastOk": 1797759614777
   },
   "yokota": {
    "ok": true,
    "count": 0,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1797756503011
+   "lastOk": 1797759622818
   },
   "sportivo": {
    "ok": true,
    "count": 3,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1797756510897
+   "lastOk": 1797759630293
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1797756512595
+   "lastOk": 1797759631943
   },
   "noah": {
-   "ok": true,
+   "ok": false,
    "count": 16,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
+   "msg": "HTTP 429",
    "lastOk": 1797756515642
   }
  }

@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797775058102,
+ "updatedAt": 1797778406296,
  "weekends": [
   [
    "2026-12-19",
@@ -22,9 +22,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689385/",
-   "booked": 7,
+   "booked": 8,
    "cap": 20,
-   "remain": 13
+   "remain": 12
   },
   {
    "fac": "noah",
@@ -68,9 +68,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689542/",
-   "booked": 28,
+   "booked": 29,
    "cap": 30,
-   "remain": 2
+   "remain": 1
   },
   {
    "fac": "noah",
@@ -198,9 +198,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689592/",
-   "booked": 15,
+   "booked": 16,
    "cap": 20,
-   "remain": 5
+   "remain": 4
   },
   {
    "fac": "noah",
@@ -288,9 +288,9 @@
    "price": "メンバー 2,000円、ビジター 2,500円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2941919/",
-   "booked": 12,
+   "booked": 13,
    "cap": 15,
-   "remain": 3
+   "remain": 2
   },
   {
    "fac": "sportivo",
@@ -313,35 +313,35 @@
    "count": 2,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
-   "lastOk": 1797775039205
+   "lastOk": 1797778386663
   },
   "yokota": {
    "ok": true,
    "count": 0,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1797775046435
+   "lastOk": 1797778394319
   },
   "sportivo": {
    "ok": true,
    "count": 3,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1797775053546
+   "lastOk": 1797778401731
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1797775055231
+   "lastOk": 1797778403400
   },
   "noah": {
    "ok": true,
    "count": 15,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
-   "lastOk": 1797775058011
+   "lastOk": 1797778406283
   }
  }
 }

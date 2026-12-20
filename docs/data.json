@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797745283591,
+ "updatedAt": 1797749801338,
  "weekends": [
   [
    "2026-12-19",
@@ -22,9 +22,9 @@
    "price": "メンバー 1,800円、ビジター 2,300円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2902775/",
-   "booked": 15,
+   "booked": 18,
    "cap": 20,
-   "remain": 5
+   "remain": 2
   },
   {
    "fac": "noah",
@@ -37,9 +37,9 @@
    "price": "メンバー 1,800円、ビジター 2,300円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2763811/",
-   "booked": 0,
+   "booked": 2,
    "cap": 20,
-   "remain": 20
+   "remain": 18
   },
   {
    "fac": "noah",
@@ -228,9 +228,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689592/",
-   "booked": 11,
+   "booked": 12,
    "cap": 20,
-   "remain": 9
+   "remain": 8
   },
   {
    "fac": "noah",
@@ -332,9 +332,9 @@
    "title": "吹田ソサイチ",
    "price": "2200円",
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/kosaru/event_3585/",
-   "booked": 0,
+   "booked": 7,
    "cap": 14,
-   "remain": 14
+   "remain": 7
   }
  ],
  "sources": {
@@ -343,35 +343,35 @@
    "count": 2,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
-   "lastOk": 1797745263697
+   "lastOk": 1797749780864
   },
   "yokota": {
    "ok": true,
    "count": 0,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1797745271689
+   "lastOk": 1797749788910
   },
   "sportivo": {
    "ok": true,
    "count": 3,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1797745279069
+   "lastOk": 1797749796614
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1797745280790
+   "lastOk": 1797749798391
   },
   "noah": {
    "ok": true,
    "count": 17,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
-   "lastOk": 1797745283580
+   "lastOk": 1797749801239
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798015427930,
+ "updatedAt": 1798043608942,
  "weekends": [
   [
    "2026-12-26",
@@ -22,9 +22,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2689385/",
-   "booked": 13,
+   "booked": 16,
    "cap": 20,
-   "remain": 7
+   "remain": 4
   },
   {
    "fac": "noah",
@@ -129,9 +129,9 @@
    "price": "現地決済 2,000円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/show/2789946/",
-   "booked": 17,
+   "booked": 19,
    "cap": 20,
-   "remain": 3
+   "remain": 1
   },
   {
    "fac": "noah",
@@ -159,9 +159,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2941361/",
-   "booked": 13,
+   "booked": 14,
    "cap": 20,
-   "remain": 7
+   "remain": 6
   },
   {
    "fac": "noah",
@@ -174,9 +174,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2933553/",
-   "booked": 8,
+   "booked": 9,
    "cap": 20,
-   "remain": 12
+   "remain": 11
   },
   {
    "fac": "noah",
@@ -189,9 +189,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2941362/",
-   "booked": 1,
+   "booked": 3,
    "cap": 20,
-   "remain": 19
+   "remain": 17
   },
   {
    "fac": "noah",
@@ -293,9 +293,9 @@
    "price": "メンバー 1,900円、ビジター 2,400円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2786452/",
-   "booked": 10,
+   "booked": 11,
    "cap": 20,
-   "remain": 10
+   "remain": 9
   },
   {
    "fac": "noah",
@@ -338,9 +338,9 @@
    "price": "メンバー 2,000円、ビジター 2,500円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2941968/",
-   "booked": 15,
+   "booked": 16,
    "cap": 20,
-   "remain": 5
+   "remain": 4
   },
   {
    "fac": "noah",
@@ -413,9 +413,9 @@
    "price": "メンバー 2,000円、ビジター 2,500円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2942019/",
-   "booked": 14,
+   "booked": 16,
    "cap": 20,
-   "remain": 6
+   "remain": 4
   },
   {
    "fac": "noah",
@@ -489,9 +489,9 @@
    "price": "メンバー 2,000円、ビジター 2,500円",
    "status": "受付け中",
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/show/2944820/",
-   "booked": 1,
+   "booked": 2,
    "cap": 20,
-   "remain": 19
+   "remain": 18
   },
   {
    "fac": "noah",
@@ -530,35 +530,35 @@
    "count": 2,
    "url": "https://yoyaku.labola.jp/r/shop/3345/event/individual/",
    "name": "e-Spark",
-   "lastOk": 1798015404999
+   "lastOk": 1798043585463
   },
   "yokota": {
    "ok": true,
    "count": 0,
    "url": "https://www.calcio-a.com/games/kansai?court_id=121",
    "name": "フットサルヨコタ",
-   "lastOk": 1798015412688
+   "lastOk": 1798043593701
   },
   "sportivo": {
    "ok": true,
    "count": 4,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_sportivo_suita/",
    "name": "Sportivo吹田",
-   "lastOk": 1798015421359
+   "lastOk": 1798043603166
   },
   "nyfc": {
    "ok": true,
    "count": 0,
    "url": "https://xn--u9jxh6fu93jnpo0q9a.com/place/kosaru_nyfc-toyonaka/",
    "name": "NYFC豊中",
-   "lastOk": 1798015423047
+   "lastOk": 1798043604928
   },
   "noah": {
    "ok": true,
    "count": 28,
    "url": "https://yoyaku.labola.jp/r/shop/3183/event/individual/",
    "name": "ノア茨木",
-   "lastOk": 1798015427767
+   "lastOk": 1798043608926
   }
  }
 }
